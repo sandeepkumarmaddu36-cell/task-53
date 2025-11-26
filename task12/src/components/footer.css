@@ -1,0 +1,41 @@
+.dashboard-footer {
+  background-color: #1f2937; /* Dark background */
+  color: #cbd5e1; /* Light text color */
+  padding: 20px 40px;
+  font-size: 14px;
+  border-top: 1px solid #374151;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 1200px;
+  width: 100%;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #9ca3af;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #fbbf24; /* Accent color on hover */
+}
+
+.footer-copyright {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 4px;
+}
